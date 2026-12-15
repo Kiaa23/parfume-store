@@ -40,3 +40,22 @@ Proyek ini bertujuan untuk mengembangkan sistem penjualan parfum berbasis websit
 
 ## Status Proyek
 Dalam tahap pengembangan.
+## Dokumentasi Tampilan Website
+
+### 1. Halaman Beranda
+![Halaman Beranda](Halaman%20beranda.png)
+
+### 2. Halaman Katalog Produk
+![Halaman Katalog](Halaman%20katalog%20produk%20parfum.png)
+
+### 3. Halaman Detail Produk
+![Detail Produk](Halaman%20detail%20produk.png)
+
+### 4. Halaman Keranjang Belanja
+![Keranjang Belanja](Halaman%20keranjang%20belanja.png)
+
+### 5. Halaman Login dan Registrasi
+![Login dan Registrasi](Halaman%20login%20atau%20registrasi.png)
+
+### 6. Halaman Admin
+![Halaman Admin](Halaman%20admin.png)
