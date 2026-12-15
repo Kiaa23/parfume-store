@@ -1,25 +1,47 @@
+
 <?php
 
 namespace Database\Seeders;
 
-use App\Models\User;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 
 class DatabaseSeeder extends Seeder
 {
-    use WithoutModelEvents;
-
-    /**
-     * Seed the application's database.
-     */
     public function run(): void
     {
-        // User::factory(10)->create();
+        // Data Brand
+        DB::table('brand')->updateOrInsert(
+            ['id_brand' => 1],
+            [
+                'nama_brand' => 'Aroma Nusantara',
+                'logo' => 'aroma-nusantara.png',
+                'deskripsi' => 'Brand parfum contoh',
+            ]
+        );
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        // Data Kategori
+        DB::table('kategori')->updateOrInsert(
+            ['id_kategori' => 1],
+            [
+                'nama_kategori' => 'Eau de Parfum',
+                'deskripsi' => 'Parfum dengan konsentrasi Eau de Parfum',
+            ]
+        );
+
+        // Data Produk
+        DB::table('produk')->updateOrInsert(
+            ['id_produk' => 1],
+            [
+                'id_brand' => 1,
+                'id_kategori' => 1,
+                'nama_produk' => 'Floral Bloom',
+                'deskripsi' => 'Parfum dengan aroma floral dan segar',
+                'harga' => 150000,
+                'stok' => 19,
+                'gambar' => 'floral-bloom.jpg',
+                'status' => 'aktif',
+            ]
+        );
     }
 }
